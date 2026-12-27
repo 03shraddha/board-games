@@ -2,6 +2,8 @@
 
 One-laptop, no-phones social deduction games. Gather round one screen and play.
 
+![Three players start a Spyfall game and one reveals a secret briefing](docs/demo.gif)
+
 **▶ Play now: [03shraddha.github.io/board-games](https://03shraddha.github.io/board-games/)**
 
 Open the link on any laptop, pick a game, and follow the on-screen prompts. No install, no accounts, no phones — the laptop is the board and the narrator. (You can also open any `.html` file below directly in a browser.)
