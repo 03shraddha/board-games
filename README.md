@@ -1,8 +1,8 @@
+<table align="right"><tr><td><img width="400" src="docs/demo.gif" alt="Three players start a Spyfall game and one reveals a secret briefing"></td></tr></table>
+
 # Board Games
 
 One-laptop, no-phones social deduction games. Gather round one screen and play.
-
-![Three players start a Spyfall game and one reveals a secret briefing](docs/demo.gif)
 
 **▶ Play now: [03shraddha.github.io/board-games](https://03shraddha.github.io/board-games/)**
 
